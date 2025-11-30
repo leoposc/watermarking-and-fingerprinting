@@ -1,4 +1,5 @@
 data/
+output/
 __pycache__/
 MNIST/
 *.pyc
@@ -16,5 +17,11 @@ MNIST/
 .vscode/
 env/
 venv/
+
+*.pgm
+*.pgn
+*.cache/
+*.jpg
+*.jpeg
 
 
